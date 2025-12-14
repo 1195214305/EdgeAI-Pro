@@ -1,0 +1,83 @@
+# EdgeAI Pro - 端侧全能智能助手系统依赖包
+
+# AI/ML 核心
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.37.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0
+
+# OpenVINO 支持（Intel 云机/AI PC 推荐）
+openvino>=2024.0
+optimum-intel[openvino]>=1.14
+
+# Ollama 支持 (本地模型推理)
+ollama>=0.1.0
+
+# 模型下载工具
+modelscope>=1.10.0
+huggingface_hub>=0.19.0
+
+# Gradio 界面
+gradio>=4.0.0
+
+# 文档处理
+PyPDF2>=3.0.0
+pymupdf>=1.24.0
+python-docx>=0.8.11
+openpyxl>=3.1.0
+python-pptx>=0.6.21
+pdfplumber>=0.10.0
+pdf2image>=1.16.0
+mammoth>=1.6.0
+
+# 图像处理
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 数据可视化
+matplotlib>=3.7.0
+plotly>=5.0.0
+seaborn>=0.12.0
+
+# 向量数据库
+faiss-cpu>=1.7.0
+chromadb>=0.4.0
+
+# 文本处理
+jieba>=0.42.1
+langdetect>=1.0.9
+
+# 网络请求
+requests>=2.31.0
+httpx>=0.25.0
+
+# 工具库
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+tqdm>=4.66.0
+rich>=13.0.0
+
+# 音频处理 (可选)
+# speechrecognition>=3.10.0
+# pyttsx3>=2.90
+
+# 数据库：使用 Python 内置 sqlite3（无需 pip 安装）
+
+# API 服务（高级功能）
+fastapi>=0.109.0
+uvicorn[standard]>=0.25.0
+pydantic>=2.0.0
+
+# 系统监控
+psutil>=5.9.0
+
+# GPU 监控 (NVIDIA, 可选)
+# pynvml>=11.0.0
+
+# 测试
+pytest>=7.4.0
